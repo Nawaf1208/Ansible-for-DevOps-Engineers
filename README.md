@@ -4,6 +4,33 @@
 
 ![](Ansible.png)
 
+## Navigation
+
+- [Exercises](#exercises)
+  - [Ansible - My First Task](#ansible---my-first-task) (Q1)
+  - [Ansible - Update and upgrade APT packages task](#ansible---update-and-upgrade-apt-packages-task) (Q2)
+  - [Ansible - My First Playbook](#ansible---my-first-playbook) (Q3)
+- [Questions](#questions)
+  - [Ansible Self Assessment](#ansible-self-assessment) (Q4-9)
+  - [Ansible - Inventory](#ansible---inventory) (Q10-11)
+  - [Ansible - Variables](#ansible---variables) (Q12-17)
+  - [Ansible - Playbooks and Roles](#ansible---playbooks-and-roles) (Q18-23)
+  - [Ansible - Error Handling](#ansible---error-handling) (Q24-26)
+  - [Ansible - Playbooks and Variables](#ansible---playbooks-and-variables) (Q27-30)
+  - [Ansible - True or False](#ansible---true-or-false) (Q31-38)
+  - [Ansible - Forks, Serial and Throttle](#ansible---forks-serial-and-throttle) (Q39)
+  - [Ansible - Pull and Vault](#ansible---pull-and-vault) (Q40-41)
+  - [Ansible - Conditionals and Loops](#ansible---conditionals-and-loops) (Q42)
+  - [Ansible - Filters](#ansible---filters) (Q43-44)
+  - [Ansible - Conditionals](#ansible---conditionals) (Q45)
+  - [Ansible - Plugins](#ansible---plugins) (Q46)
+  - [Ansible - Include and Import](#ansible---include-and-import) (Q47)
+  - [Ansible - Editing Files](#ansible---editing-files) (Q48)
+  - [Ansible - Execution and Strategy](#ansible---execution-and-strategy) (Q49-52)
+  - [Ansible - Testing](#ansible---testing) (Q53-55)
+  - [Ansible - Debugging](#ansible---debugging) (Q56)
+  - [Ansible - Collections](#ansible---collections) (Q57)
+
 ## Exercises
 
 ## Ansible - My First Task
@@ -299,6 +326,8 @@ $\color{green}{\text{Answer}}$
 
 </details>
 
+## Ansible - Playbooks and Roles
+
 <details>
 <summary><b><i>18.You want to run Ansible playbook only on specific minor version of your OS, how would you achieve that?</i></b></summary>
 
@@ -436,6 +465,8 @@ You can create this layout with `ansible-galaxy init my_role`.
 
 </details>
 
+## Ansible - Error Handling
+
 <details>
 <summary><b><i>24.What 'blocks' are used for in Ansible?</i></b></summary>
 
@@ -514,6 +545,8 @@ Another way is to use `ignore_errors` with `register`, and then run the command 
 ```
 
 </details>
+
+## Ansible - Playbooks and Variables
 
 <details>
 <summary><b><i>27.Write a playbook to install 'zlib' and 'vim' on all hosts if the file '/tmp/mario' exists on the system.</i></b></summary>
@@ -644,6 +677,8 @@ A full list can be found at [PlayBook Variables](https://docs.ansible.com/ansibl
 
 </details>
 
+## Ansible - True or False
+
 <details>
 <summary><b><i>31.True or False? A module is a collection of tasks</i></b></summary>
 
@@ -716,6 +751,8 @@ False. It means run on all hosts except the ones in the controllers group. The `
 
 </details>
 
+## Ansible - Forks, Serial and Throttle
+
 <details>
 <summary><b><i>39.Explain the Difference between Forks and Serial & Throttle.</i></b></summary>
 
@@ -746,6 +783,8 @@ tasks:
 ```
 
 </details>
+
+## Ansible - Pull and Vault
 
 <details>
 <summary><b><i>40.What is ansible-pull? How is it different from how ansible-playbook works?</i></b></summary>
@@ -794,6 +833,8 @@ ansible-playbook playbook.yml --vault-password-file ~/.vault_pass
 ```
 
 </details>
+
+## Ansible - Conditionals and Loops
 
 <details>
 <summary><b><i>42.Demonstrate each of the following with Ansible:
@@ -844,6 +885,8 @@ Both together, create the users only if the host is Debian based:
 
 </details>
 
+## Ansible - Filters
+
 <details>
 <summary><b><i>43.What are filters? Do you have experience with writing filters?</i></b></summary>
 
@@ -883,8 +926,6 @@ Then it is used like any other filter:
 
 </details>
 
-## Ansible - Filters
-
 <details>
 <summary><b><i>44.Write a filter to capitalize a string</i></b></summary>
 
@@ -909,6 +950,8 @@ Then use it in a playbook like any other filter:
 ```
 
 </details>
+
+## Ansible - Conditionals
 
 <details>
 <summary><b><i>45.You would like to run a task only if previous task changed anything. How would you achieve that?</i></b></summary>
@@ -950,6 +993,8 @@ handlers:
 
 </details>
 
+## Ansible - Plugins
+
 <details>
 <summary><b><i>46.What are callback plugins? What can you achieve by using callback plugins?</i></b></summary>
 
@@ -976,6 +1021,8 @@ callbacks_enabled = timer, profile_tasks
 
 </details>
 
+## Ansible - Include and Import
+
 <details>
 <summary><b><i>47.What is the difference between `include_task` and `import_task`?</i></b></summary>
 
@@ -1001,6 +1048,8 @@ What that means in practice:
 ```
 
 </details>
+
+## Ansible - Editing Files
 
 <details>
 <summary><b><i>48.File '/tmp/exercise' includes the following content
@@ -1042,7 +1091,7 @@ $\color{green}{\text{Answer}}$
 ## Ansible - Execution and Strategy
 
 <details>
-<summary><b><i>48.True or False? By default, Ansible will execute all the tasks in play on a single host before proceeding to the next host</i></b></summary>
+<summary><b><i>49.True or False? By default, Ansible will execute all the tasks in play on a single host before proceeding to the next host</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1052,7 +1101,7 @@ This behavior is described as "strategy" in Ansible and it's configurable.
 </details>
 
 <details>
-<summary><b><i>49.What is a "strategy" in Ansible? What is the default strategy?</i></b></summary>
+<summary><b><i>50.What is a "strategy" in Ansible? What is the default strategy?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1061,7 +1110,7 @@ A strategy in Ansible describes how Ansible will execute the different tasks on 
 </details>
 
 <details>
-<summary><b><i>50.What strategies are you familiar with in Ansible?</i></b></summary>
+<summary><b><i>51.What strategies are you familiar with in Ansible?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1072,7 +1121,7 @@ $\color{green}{\text{Answer}}$
 </details>
 
 <details>
-<summary><b><i>51.What the `serial` keyword is used for?</i></b></summary>
+<summary><b><i>52.What the `serial` keyword is used for?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1092,7 +1141,7 @@ If your group has 8 hosts. It will run the whole play on 4 hosts and then the sa
 ## Ansible - Testing
 
 <details>
-<summary><b><i>52.How do you test your Ansible based projects?</i></b></summary>
+<summary><b><i>53.How do you test your Ansible based projects?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1107,7 +1156,7 @@ There are a few levels of testing:
 </details>
 
 <details>
-<summary><b><i>53.What is Molecule? How does it works?</i></b></summary>
+<summary><b><i>54.What is Molecule? How does it works?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1124,7 +1173,7 @@ The basic flow of `molecule test` is:
 </details>
 
 <details>
-<summary><b><i>54.You run Ansible tests and you get "idempotence test failed". What does it mean? Why idempotence is important?</i></b></summary>
+<summary><b><i>55.You run Ansible tests and you get "idempotence test failed". What does it mean? Why idempotence is important?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1143,7 +1192,7 @@ A common reason for this failure is using `command` or `shell` tasks, which run 
 ## Ansible - Debugging
 
 <details>
-<summary><b><i>55.How to find out the data type of a certain variable in one of the playbooks?</i></b></summary>
+<summary><b><i>56.How to find out the data type of a certain variable in one of the playbooks?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
@@ -1164,7 +1213,7 @@ For example, to print it in a task:
 ## Ansible - Collections
 
 <details>
-<summary><b><i>56.What are collections in Ansible?</i></b></summary>
+<summary><b><i>57.What are collections in Ansible?</i></b></summary>
 
 $\color{green}{\text{Answer}}$
 
