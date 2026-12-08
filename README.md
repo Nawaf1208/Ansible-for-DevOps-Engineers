@@ -642,6 +642,8 @@ Here is the order of precedence from least to greatest (the last listed variable
 
 A full list can be found at [PlayBook Variables](https://docs.ansible.com/ansible/latest/user_guide/playbooks_variables.html#ansible-variable-precedence). Also, note there is a significant difference between Ansible 1.x and 2.x.
 
+</details>
+
 <details>
 <summary><b><i>31.True or False? A module is a collection of tasks</i></b></summary>
 
